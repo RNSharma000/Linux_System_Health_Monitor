@@ -1,0 +1,23 @@
+nano linux_system_health.sh
+
+!#/bin/bash
+
+echo "CPU Load:"
+uptime
+
+echo -e "\nMemory Usage:"
+free -h
+
+echo -e "\nDisk Usage:"
+df -h
+
+echo -e "\nTop 5 Processes:"
+ps aux --sort=-%cpu | head -n 6
+
+chmod 777 linux_system_health.sh
+
+./linux_system_health.sh
+
+
+
+
